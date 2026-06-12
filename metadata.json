@@ -1,0 +1,6 @@
+{
+  "name": "Accounting Assessment for Mohammed",
+  "description": "An interactive, inspiring accounting fundamentals test designed for Mohammed, featuring positive reinforcement, performance tracking, and direct feedback on financial statements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
